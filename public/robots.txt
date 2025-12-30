@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /berita
+Allow: /tentang
+Allow: /donasi
+Allow: /quran
+Allow: /jadwal-kajian
+Allow: /pustaka
+Allow: /live-streaming
+Allow: /laporan-keuangan
+Allow: /wakaf
+Allow: /zakat
+Allow: /infaq
+
+Sitemap: https://example.com/sitemap.xml
